@@ -1,0 +1,34 @@
+# Виртуальное окружение
+venv/
+
+# Кэш Python
+__pycache__/
+pycache/
+*.py[cod]
+
+# Кэш pytest
+.pytest_cache/
+
+# Локальные JSON-файлы с реальными данными (состояние бота, выгрузки и т.п.)
+*.json
+
+# Папка с домашними заданиями
+HW/
+
+# Файлы с API-ключами и секретами
+.env
+.env.*
+!.env.example
+ProxyAPI.txt
+VK.txt
+*key*.txt
+*token*.txt
+secrets.*
+
+# Локальное состояние vkbottle
+.vkbottle/
+
+# Логи и IDE
+*.log
+.idea/
+.vscode/
